@@ -18,3 +18,6 @@ Welcome to the Sawtooth-Explorer wiki!
 4. 현재 페이로드를 base64 디코딩을 해 가져오면 글자가 깨집니다. 페이로드 프로토타입의 내용을 직접 긁어올 방법을 찾아야 합니다. 
 
 이상입니다. 
+
+docker rmi $(docker images | grep 'market*' | awk '{print $3}') : 도커 이미지 지우기, 마켓을 딴걸로 바꾸면 됨
+docker rmi $(docker images | grep '^<none>' | awk '{print $3}') : none 이미지 제거
